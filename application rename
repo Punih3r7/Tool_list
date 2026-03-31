@@ -7,16 +7,16 @@ Step-by-Step Workflow
 Use grep -i to find the exact filename, ignoring case sensitivity.
 
 Bash
-ls /usr/share/applications/ | grep -i kazam
+>>ls /usr/share/applications/ | grep -i kazam
 2. Open the file with Root Privileges
 Use your preferred text editor (Sublime Text or Mousepad).
 
 Bash
 # Using Sublime Text
-sudo subl /usr/share/applications/kazam.desktop
+>>sudo subl /usr/share/applications/kazam.desktop
 
 # OR using Mousepad
-sudo mousepad /usr/share/applications/kazam.desktop
+>>sudo mousepad /usr/share/applications/kazam.desktop
 3. Modify the Name Field
 Search for the line starting with Name= and change the value after the equals sign.
 
